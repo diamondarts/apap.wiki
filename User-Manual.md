@@ -41,4 +41,4 @@ The processor will then have generated an API documentation in the specified dir
 
 # Contact #
 
-Please post questions or any other feedback at [this article in the SAP Developer Network code gallery](https://wiki.sdn.sap.com/wiki/x/X4Y).
+Please post questions or any other feedback at [this article in the SAP Developer Network code gallery](http://wiki.scn.sap.com/wiki/display/Snippets/Generate+javadoc-style+documentation+of+SAP+repository+objects).

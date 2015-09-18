@@ -21,4 +21,4 @@ Furthermore, the should be another set of stylesheets which convert the XML to P
 
 # Contact #
 
-Please post questions or any other feedback at [this article in the SAP Developer Network code gallery](https://wiki.sdn.sap.com/wiki/x/X4Y).
+Please post questions or any other feedback at [this article in the SAP Developer Network code gallery](http://wiki.scn.sap.com/wiki/display/Snippets/Generate+javadoc-style+documentation+of+SAP+repository+objects).
