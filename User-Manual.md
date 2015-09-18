@@ -25,14 +25,14 @@ The report may run a while, depending on the size of the selected packages. It w
 
 The other [files of the project](https://github.com/diamondarts/apap) take care of xslt-processing the APAP XML file to the destination format. Currently, only HTML is supported.
 
-Unfortunately, the master file [apap.xsl](http://apap.googlecode.com/svn/trunk/apap.xsl) contains some directions proprietary to [Xalan](http://xalan.apache.org/). So you are currently restricted to using this XSLT processor.
+Unfortunately, the master file [apap.xsl](https://github.com/diamondarts/apap/blob/master/apap.xsl) contains some directions proprietary to [Xalan](http://xalan.apache.org/). So you are currently restricted to using this XSLT processor.
 
 If you have not yet done so, set up the XSLT processor:
   * Maybe your system already features the XSLT processor. For example, the Ubuntu distribution already provides the Xalan processor in the default installation (I think).
   * Otherwise set up the processor according to the instructions at the [Xalan homepage](http://xalan.apache.org/).
   * Another possibility is to use the [EclipseXSLT plugin](http://eclipsexslt.sourceforge.net/) which allows you to run the XSLT processor from within the Eclipse Workbench.
 
-Use the XSLT processor to process the output file from above with the stylesheet [apap.xsl](http://apap.googlecode.com/svn/trunk/apap.xsl). You may pass a different directory as parameter `workdir` to the processor, but that parameter must end with a separator. The command line might therefore look like this (assuming the generated output file from the step above was named zapap.xml):
+Use the XSLT processor to process the output file from above with the stylesheet [apap.xsl](https://github.com/diamondarts/apap/blob/master/apap.xsl). You may pass a different directory as parameter `workdir` to the processor, but that parameter must end with a separator. The command line might therefore look like this (assuming the generated output file from the step above was named zapap.xml):
 
     java org.apache.xalan.xslt.Process -in zapap.xml -xsl apap.xsl -param workdir c:\temp\
 
