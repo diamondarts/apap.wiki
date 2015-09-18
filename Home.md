@@ -26,7 +26,7 @@ Advantages of this process:
 ## Generate an XML file from the repository objects
 This step requires that the report ZAPAP is present in your SAP system. It may be downloaded from the project website either as a text file or, if you are familiar with SAPlink, as a Slinkee.
 
-
+![Selection screen of report ZAPAP](https://github.com/diamondarts/apap/wiki/images/selectionscreen-0.2.jpg)
 
 At the selection screen, you may enter an arbitrary name for the "application", which will be the outermost tag of the output file. Select one or more packages to be included into the output file. If your project contains a hierarchy of packages, it may be simpler to enter the top-level package and let the report select the subpackages recursively.
 
@@ -68,9 +68,13 @@ The processor will then generate the API documentation in the specified director
 
 The content of the main frame differs between the repository objects. Examples:
 
-* Domains may contain a list of fixed values or a link to a value table. 
-* Function groups enumerate their function modules along with their parameters and links the respective data elements. 
-* Classes and interfaces feature the inheritance hierarchy, their attributes, methods and events, including those inherited from super classes. 
+* Domains may contain a list of fixed values or a link to a value table.
+![Image of generated domain documentation](https://github.com/diamondarts/apap/wiki/images/sample_doma-0.2.jpg)
+* Function groups enumerate their function modules along with their parameters and links the respective data elements.
+![Image of generated function group documentation](https://github.com/diamondarts/apap/wiki/images/sample_fugr-0.2.jpg)
+* Classes and interfaces feature the inheritance hierarchy, their attributes, methods and events, including those inherited from super classes.
+![Images of generated class documentation](https://github.com/diamondarts/apap/wiki/images/sample_clas-0.2.jpg)
+
 The main frame also provides a navigation bar at the top and at the button, with some standard elements and some object-specific entries.
 
 # Future enhancements
